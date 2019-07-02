@@ -7,7 +7,9 @@ We have three types of plans, Free, Basic and ITSP.
 | Static Policy  | Configurable Policy  | Multiuser Policy |
 | Signature Blacklist | Signature Blacklist | Signature Blacklist |
 | IP Blacklist | IP Blacklist | IP Blacklist |
-
+| DNIS Blacklist | DNIS Blacklist | DNIS Blacklist |
+| Heuristic | Heuristic | Heuristic |
+|  | Block Simultaneous Calls | Block Simultaneous Calls |
 
 
 # Free
