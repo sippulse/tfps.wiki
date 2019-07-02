@@ -1,7 +1,8 @@
+# TFPS
 
-Welcome to the TFPS documentation!
+<center>![TFPS Logo](![TFPS dashboard](https://github.com/sippulse/tfps/blob/master/tfpssmall.JPG))</center>
 
-
+## VoIP Fraud Prevention Made Simple 
 
 Telephony Fraud Prevention System TFPS is designed to prevent international traffic pumping, validating or rejecting calls. It works by screening and matching several attributes of a phone call against specific rules (user rules and system defined). The service is delivered thru a HTTP, SIP redirects or thru our free SBC.
 
