@@ -1,6 +1,6 @@
 # TFPS
 
-<center>![TFPS Logo](![TFPS dashboard](https://github.com/sippulse/tfps/blob/master/tfpssmall.jpg))</center>
+![TFPS Logo](![TFPS dashboard](https://github.com/sippulse/tfps/blob/master/tfpssmall.jpg))
 
 ## VoIP Fraud Prevention Made Simple 
 
