@@ -1,7 +1,7 @@
 # TFPS
 
 <center>
-![](https://github.com/sippulse/tfps/blob/master/tfpssmall.png)
+![TFPS](https://github.com/sippulse/tfps/blob/master/tfpssmall.png)
 </center>
 
 ## VoIP Fraud Prevention Made Simple 
