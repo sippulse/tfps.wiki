@@ -16,9 +16,9 @@ We have three types of plans, Free, Basic and ITSP.
 |  | Call Quota Off Hours | Call Quota Off Hours |
 |  | Block source Geo IP country | Block source Geo IP country |
 |  | Block destination country | Block destination country |
-|  | Block destination country | Block destination country |
+|  |  | Policy per user |
 |  |  | In house server (optional) |
-|  |  | Local honeypot |
+|  |  | Local honeypot (optional) |
 
 
 
