@@ -1,4 +1,7 @@
+
 Welcome to the TFPS documentation!
+
+![TFPS security policy](https://github.com/sippulse/tfps/blob/master/screenshot_tfps_01.JPG)
 
 Overview\
 Creating an account\
