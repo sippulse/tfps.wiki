@@ -2,11 +2,11 @@
 
 ## VoIP Fraud Prevention Made Simple 
 
-Telephony Fraud Prevention System TFPS is designed to prevent international traffic pumping, validating or rejecting calls. It works by screening and matching several attributes of a phone call against specific rules (user rules and system defined). The service is delivered thru a HTTP, SIP redirects or thru our free SBC.
+Telephony Fraud Prevention System TFPS is designed to prevent international traffic pumping, validating or rejecting calls. It works by screening and matching several attributes of a phone call against specific rules (user rules and system defined). The service is delivered using HTTP restful APIs or SIP redirects. For systems who does not support neither SIP redirects or HTTP rest can use our free SBC.
 
 ![TFPS dashboard](https://github.com/sippulse/tfps/blob/master/screenshot_tfps_02.JPG)
 
-The system was created for IP PBX users and ITSP (Internet Telephony Service Providers).  Below, we describe the benefits to use the system.
+The system was created for IP PBX users and ITSP (Internet Telephony Service Providers).  Below, we describe the benefits of using the system. 
 
 ## PBX owners
 
