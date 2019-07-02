@@ -1,4 +1,4 @@
-# System overview
+
 
 Telephony Fraud Prevention System TFPS is designed to prevent international traffic pumping, validating or rejecting calls. It works by screening and matching several attributes of a phone call against specific rules (user rules and system defined). The service is delivered thru a HTTP, SIP redirects or thru our free SBC.
 
