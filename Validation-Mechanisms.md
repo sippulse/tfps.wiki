@@ -1,4 +1,3 @@
-# Overview
 
 TFPS adopts two types of integration mechanisms with your IP PBX or Sotswitch. You may use SIP redirect calls or and HTTP restful API. 
 
@@ -14,7 +13,6 @@ Check the images below
 
 <!-- wp:paragraph -->
 <p> Suppose we can spawn only two process per time, the time to send a request is 1ms and the response time is 100ms. In the first case with the REST API we would send two calls in the first 1ms and wait for the answer for 100ms and then send two additional requests and wait for another 100ms. The total time to process would be 1+100+1+100 = 202ms. In the second case using SIP redirects, we would process two requests at 1ms, plus two requests at 1ms. After 100ms we would process the answer in 1ms and two other answers in another 1 ms.  The total time would be 2+100+2 = 104 ms.  Additionally the processing would be non-blocking. </p>
-<!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 <p>That's why we recommend for telephony server to use SIP redirects as a way to get information from a server.  Many other systems such as Local Number Portability Servers and Least Cost Routing servers also use SIP redirects because of its performance and compatibility. </p>
