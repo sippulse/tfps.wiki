@@ -2,7 +2,8 @@ We have three types of plans, Free, Basic and ITSP.
 
 | Free  | Basic | ITSP |
 | --- | --- |---|
-| Content Cell  | Content Cell  |--|
+| 1K queries | 25K queries | Unlimited |
+| 1 cps | 1 cps | 10 cps |
 | Content Cell  | Content Cell  |--|
 
 
