@@ -30,6 +30,8 @@ Beyond the blacklist rules, calls will also be checked against pre or dynamicall
 
 If the call is screened and nothing is found the system returns and approval code (e.g A00). In the other hand if the call is rejected an specific code depending on the detection method is returned (e.g R03).  It is up to the PBX owner to decide what to do with rejected calls. You can simply discard or send the call to an operator for manual acceptance.
 
+![TFPS Response Codes](https://github.com/sippulse/tfps/blob/master/screenshot_tfps_03.JPG)
+
 # Configuration Overview
 
 There are three methods of operation, Free, Basic and ITSP.  In the Free Plan, the system is completely automated, there is nothing to configure. In the Basic mode you can configure call thresholds and Geo restrictions. In the ITSP mode you can have your own domain and configure different policies for different users.  We will have a detailed description of the system in the next chapters.
