@@ -1,9 +1,9 @@
 We have three types of plans, Free, Basic and ITSP.
 
 | Free  | Basic | ITSP |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| ------------- | ------------- |--|
+| Content Cell  | Content Cell  |--|
+| Content Cell  | Content Cell  |--|
 
 
 # Free
