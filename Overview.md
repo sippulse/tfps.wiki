@@ -24,6 +24,8 @@ Beyond the blacklist rules, calls will also be checked against pre or dynamicall
 * Country of Destination (Dialed #)
 * Exclusive Anomaly detection in the traffic
 
+https://github.com/sippulse/tfps/blob/master/screenshot_tfps_01.JPG
+
 If the call is screened and nothing is found the system returns and approval code (e.g A00). In the other hand if the call is rejected an specific code depending on the detection method is returned (e.g R03).  It is up to the PBX owner to decide what to do with rejected calls. You can simply discard or send the call to an operator for manual acceptance.
 
 # Configuration Overview
