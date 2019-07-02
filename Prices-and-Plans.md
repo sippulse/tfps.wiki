@@ -10,6 +10,19 @@ We have three types of plans, Free, Basic and ITSP.
 | DNIS Blacklist | DNIS Blacklist | DNIS Blacklist |
 | Heuristic | Heuristic | Heuristic |
 |  | Block Simultaneous Calls | Block Simultaneous Calls |
+|  | Block Sim. Calls Off Hours | Block Sim. Calls Off Hours |
+|  | Call Quota | Call Quota |
+|  | Call Quota Off Hours | Call Quota Off Hours |
+|  | Block source Geo IP country | Block source Geo IP country |
+|  | Block destination country | Block destination country |
+|  | Block destination country | Block destination country |
+|  |  | In house server (optional) |
+|  |  | Local honeypot |
+
+
+
+
+
 
 
 # Free
