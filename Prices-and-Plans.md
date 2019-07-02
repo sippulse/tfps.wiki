@@ -2,6 +2,7 @@ We have three types of plans, Free, Basic and ITSP.
 
 | Free  | Basic | ITSP |
 | --- | --- |---|
+| 0,00 | 24,95/month | Contact Us |
 | 1K queries | 25K queries | Unlimited |
 | 1 cps | 1 cps | 10 cps |
 | Static Policy  | Configurable Policy  | Multiuser Policy |
