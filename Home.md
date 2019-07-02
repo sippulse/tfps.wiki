@@ -1,6 +1,4 @@
 
-![TFPS - VoIP Fraud Prevention System](https://github.com/sippulse/tfps/blob/master/tfpssmall.png)
-
 Welcome to the TFPS documentation!
 
 [Overview](https://github.com/sippulse/tfps/wiki/Overview)\
