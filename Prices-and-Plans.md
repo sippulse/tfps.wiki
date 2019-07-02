@@ -10,7 +10,7 @@ Priced at US$25,00 per month, it gives you access to the admin interface were yo
 
 # ITSP (Internet Telephony Service Provider)
 
-The ITSP plans are customized according to the volumes and special requirements. ITSPs have their own domains and can create individual security policy's for its customers. In dedicated mode they also have access to the APIs to integrate their solutions. We also recommend to run a local honeypot for early detection of targeted attacks. 
+The ITSP plans are customized according to the volumes and special requirements. ITSPs have their own domains and can create individual security policy's for its customers. In dedicated mode they also have access to the APIs to integrate their solutions. We also recommend to run a local honeypot for early detection of targeted attacks. Please, send an email to info@tfps.co for more information.
 
 # FreeSBC
 
