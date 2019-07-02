@@ -5,7 +5,7 @@ We have three types of plans, Free, Basic and ITSP.
 | 0,00 | 24,95/month | Contact Us |
 | Ltd. Time Offer | Ltd. Time Offer ||
 | 1K queries/month | 10K queries/month | Unlimited |
-| 1c/add. query | 1c/add query | |
+| 1c / add. query | 1c / add. query | |
 | 1 cps | 1 cps | Consult |
 | Static Policy  | Configurable Policy  | Multiuser Policy |
 | Signature Blacklist | Signature Blacklist | Signature Blacklist |
