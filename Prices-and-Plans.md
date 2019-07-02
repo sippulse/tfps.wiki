@@ -4,7 +4,10 @@ We have three types of plans, Free, Basic and ITSP.
 | --- | --- |---|
 | 1K queries | 25K queries | Unlimited |
 | 1 cps | 1 cps | 10 cps |
-| Content Cell  | Content Cell  |--|
+| Static Policy  | Configurable Policy  | Multiuser Policy |
+| Signature Blacklist | Signature Blacklist | Signature Blacklist |
+| IP Blacklist | IP Blacklist | IP Blacklist |
+
 
 
 # Free
