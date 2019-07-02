@@ -1,6 +1,8 @@
 # System overview
 
-Telephony Fraud Prevention System TFPS is designed to prevent international traffic pumping. It works by screening and matching several attributes of a phone call against specific rules (user rules and system defined). The service is delivered thru a HTTP, SIP redirects or thru our free SBC.
+Telephony Fraud Prevention System TFPS is designed to prevent international traffic pumping, validating or rejecting calls. It works by screening and matching several attributes of a phone call against specific rules (user rules and system defined). The service is delivered thru a HTTP, SIP redirects or thru our free SBC.
+
+![TFPS dashboard](https://github.com/sippulse/tfps/blob/master/screenshot_tfps_02.JPG)
 
 The system was created for IP PBX users and ITSP (Internet Telephony Service Providers).  Below, we describe the benefits to use the system.
 
@@ -24,7 +26,7 @@ Beyond the blacklist rules, calls will also be checked against pre or dynamicall
 * Country of Destination (Dialed #)
 * Exclusive Anomaly detection in the traffic
 
-https://github.com/sippulse/tfps/blob/master/screenshot_tfps_01.JPG
+![TFPS Security Policy](https://github.com/sippulse/tfps/blob/master/screenshot_tfps_01.JPG)
 
 If the call is screened and nothing is found the system returns and approval code (e.g A00). In the other hand if the call is rejected an specific code depending on the detection method is returned (e.g R03).  It is up to the PBX owner to decide what to do with rejected calls. You can simply discard or send the call to an operator for manual acceptance.
 
