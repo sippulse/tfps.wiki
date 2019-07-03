@@ -1,5 +1,8 @@
 Frequently Asked Questions
 
+Q - What systems are supported by TFPS \ 
+A - 
+
 Q - If a hacker send a thousand calls in an attack, I will have to pay for all the traffic.\ 
 A - Yes, however you can block the IP in your PBX just after the attack. You may use fail2ban integrated with TFPS. 
 
