@@ -2,8 +2,8 @@ We have three types of plans, Free, Basic and ITSP.
 
 | Free  | Basic | ITSP |
 | --- | --- |---|
-| 0,00 | 24,95/month | Contact Us |
-|| 199.95/year||
+| 0,00 | 24,95/monthly plan | Contact Us |
+|| 199.95/yearly plan||
 | Ltd. Time Offer | Ltd. Time Offer ||
 | 1K queries/month | 10K queries/month | Unlimited |
 | No additional queries | 0.1 cents / add. query | Consult |
