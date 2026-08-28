@@ -1,8 +1,14 @@
-![TFPS VoIP Fraud Prevention System](https://github.com/sippulse/tfps/blob/master/tfpssmall.png)
+**TFPS documentation**
 
-[Home](https://github.com/sippulse/tfps/wiki/Home)\
-[Creating an account](https://github.com/sippulse/tfps/wiki/Creating-an-account)\
-[TFPS Manual 2.01 PDF](https://github.com/sippulse/tfps/blob/master/SIPPULSE_TFPS_UserGuide_2_0_1.pdf)\
-[FAQ](https://github.com/sippulse/tfps/wiki/faq)
+- [Home](Home)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Operations](Operations)
+- [Architecture and detection](Architecture-and-detection)
+- [Limitations and FAQ](Limitations-and-FAQ)
 
-[Login](http://www.tfps.co/tfpsadmin/pages/home/home.jsf)
+---
+
+- [Project website](https://tfps.co)
+- [Source code](https://github.com/sippulse/tfps)
+- [Issue tracker](https://github.com/sippulse/tfps/issues)
