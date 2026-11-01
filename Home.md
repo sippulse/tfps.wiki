@@ -21,8 +21,13 @@ The default **prevention** layer detects and enforces against:
 - addresses from APIBAN, when configured.
 
 The optional `--behavioural` layer looks for international revenue-share fraud from a
-compromised downstream PBX. It is **highly experimental**. It learns for 30 days by default
-and currently detects and reports verdicts; behavioural enforcement is not implemented.
+compromised downstream PBX: new dialling prefixes, new destination ranges, floods of
+`404`/`403` answers while the attacker hunts for premium-rate numbers, and volume spikes. It
+is **experimental**. It learns for 30 days by default, then reports its verdicts; with
+`--enforce-behavioural` it also drops the source at XDP. The forged SIP `603` is not
+implemented.
+
+**Current release: [v0.3.1](https://github.com/sippulse/tfps/releases/tag/v0.3.1).**
 
 ## Start here
 

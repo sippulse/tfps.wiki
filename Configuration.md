@@ -15,6 +15,7 @@ values are startup errors rather than being silently ignored.
   "ignoreip": ["10.0.0.0/8", "203.0.113.7"],
   "home_countries": ["BR"],
   "behavioural": false,
+  "enforce_behavioural": false,
   "learn_days": 30,
   "block_ttl": 3600,
   "iface": "eth0"
@@ -54,7 +55,9 @@ the experimental behavioural detector.
 - `injection`: SIP URI patterns added to the built-in list;
 - `scanners`: scanner domains or tool names added to identity matching;
 - `apiban_key`: background APIBAN synchronization;
-- `behavioural`: experimental behavioural detection; and
+- `behavioural`: experimental behavioural detection;
+- `enforce_behavioural`: write behavioural verdicts into XDP instead of only reporting them
+  (requires `behavioural`); and
 - `db`, `checkpoint_every`, `stats_every`, and `block_ttl`: persistence and timing.
 
 See the [complete README configuration reference](https://github.com/sippulse/tfps#configuration--etctfpsconfigjson).
